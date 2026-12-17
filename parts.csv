@@ -1,0 +1,11 @@
+Part,Quantity,SolidWorks file
+Axle rod,2,axlerod.SLDPRT
+Chassis,1,chasis.SLDPRT
+Dashboard,1,dashboard.SLDPRT
+Headlight,2,headlight.SLDPRT
+Body,1,Part1.SLDPRT
+Rim,4,rim.SLDPRT
+Seat,2,seat.SLDPRT
+Steering wheel,1,steering wheel.SLDPRT
+Tire,4,tirea.SLDPRT
+Windshield,1,windshields.SLDPRT
