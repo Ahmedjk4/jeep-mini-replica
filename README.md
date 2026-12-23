@@ -31,3 +31,5 @@ I wanted to learn Solidworks real work so I started drawing a miniature Jeep on 
 
 
 ### Built For Hack Club Embassy YSWS
+
+Disclosure: This readme me was drafted by Chatgpt but I edited it my self and wrote new things by myself.
