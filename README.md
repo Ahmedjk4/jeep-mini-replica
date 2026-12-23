@@ -28,3 +28,6 @@ I wanted to learn Solidworks real work so I started drawing a miniature Jeep on 
 
 - Full assembly envelope (mm): 655 × 314 × 313.
 - Physical print and fit are unverified because I didn't print it yet (waiting to get my own 3d printer).
+
+
+### Built For Hack Club Embassy YSWS
