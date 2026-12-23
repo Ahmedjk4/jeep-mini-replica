@@ -1,0 +1,13 @@
+﻿Part Name,STEP File,Quantity,Key Dimensions (mm),Unit,Recommended Material,Solid CAD Mass per Part (g),Benchmark Rate (USD/g),Est. Unit Price (USD),Est. Line Total (USD),Price Source
+Axle rod,axlerod.STEP,2,15.00 x 14.99 x 275.00,pcs,PLA,59.76,0.05,2.99,5.98,https://printlegion.hackclub.com/docs/printers
+Chassis half 1,chasis.STEP,1,220.00 x 49.93 x 313.69,pcs,PLA,622.52,0.05,31.13,31.13,https://printlegion.hackclub.com/docs/printers
+Chassis half 2,chasis.STEP,1,240.00 x 49.93 x 336.24,pcs,PLA,632.33,0.05,31.62,31.62,https://printlegion.hackclub.com/docs/printers
+Dashboard,dashboard.STEP,1,218.00 x 103.47 x 103.61,pcs,PLA,135.48,0.05,6.77,6.77,https://printlegion.hackclub.com/docs/printers
+Headlight,headlight.STEP,2,5.00 x 29.99 x 29.99,pcs,PLA,1.1,0.05,0.05,0.1,https://printlegion.hackclub.com/docs/printers
+Body,Part1.STEP,1,570.00 x 115.00 x 310.00,pcs,PLA,3923.08,0.05,196.15,196.15,https://printlegion.hackclub.com/docs/printers
+Rim,rim.STEP,4,42.50 x 111.70 x 111.70,pcs,PLA,173.28,0.05,8.66,34.64,https://printlegion.hackclub.com/docs/printers
+Seat,seat.STEP,2,133.67 x 133.99 x 100.00,pcs,PLA,626.95,0.05,31.35,62.7,https://printlegion.hackclub.com/docs/printers
+Steering wheel,steering wheel.STEP,1,57.50 x 67.44 x 67.48,pcs,PLA,14.12,0.05,0.71,0.71,https://printlegion.hackclub.com/docs/printers
+Tire,tirea.STEP,4,35.00 x 150.00 x 150.00,pcs,TPU 95A,102.69,0.25,25.67,102.68,https://x3dstudios.com/blog/how-much-does-custom-3d-printing-cost
+Windshield,windshields.STEP,1,28.78 x 134.74 x 260.00,pcs,PLA,76,0.05,3.8,3.8,https://printlegion.hackclub.com/docs/printers
+TOTAL,,,,,,,,,476.28,
